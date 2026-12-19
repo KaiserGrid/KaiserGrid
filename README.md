@@ -36,7 +36,18 @@ Mechanical & Industrial Engineer bridging **high-precision aerospace manufacturi
 ### Original Builds
 
 <!-- REPOS:START -->
-_Syncing repositories…_
+Showing **8** original committed repositories *(sorted by latest push)*.
+
+| Repository | Summary | Stack | Stars | Updated |
+| :--- | :--- | :--- | :---: | :---: |
+| [**Still**](https://github.com/KaiserGrid/Still) | A minimalist, distraction-free Android home screen launcher engineered for calm daily use, instant keyboard-first navig… | `Kotlin` | 0 | Dec 19, 2026 |
+| [**Liquid-FIles**](https://github.com/KaiserGrid/Liquid-FIles) | Liquid Files is a fast, modern Android file manager built with Kotlin, Jetpack Compose, and Material Design 3 featuring… | `Kotlin` | 0 | Dec 19, 2026 |
+| [**Outskill_GEN_AI_Workshop**](https://github.com/KaiserGrid/Outskill_GEN_AI_Workshop) | _No description added yet._ | `Source` | 0 | Sep 06, 2025 |
+| [**DataQuery_AI**](https://github.com/KaiserGrid/DataQuery_AI) | a cross-platform system enabling users to upload spreadsheet files, which are parsed and converted into DuckDB tables.… | `Python` | 2 | Aug 17, 2025 |
+| [**MathMusic**](https://github.com/KaiserGrid/MathMusic) | A test case to use python & mathmatical equation to create music | `Python` | 0 | Aug 12, 2025 |
+| [**Portable-Python-3.9.13**](https://github.com/KaiserGrid/Portable-Python-3.9.13) | An embedded python with dlib, cmake, opencv, numpy, facenet, facerecognizer , tkinter-embed pre installed.(For Windows… | `Python` | 0 | Aug 12, 2025 |
+| [**WebApp-development**](https://github.com/KaiserGrid/WebApp-development) | _No description added yet._ | `HTML` | 0 | Sep 14, 2024 |
+| [**HandTrackingSystem**](https://github.com/KaiserGrid/HandTrackingSystem) | Using MediaPipe and OpenCV to track hand through camera of any pc | `Source` | 0 | Apr 06, 2021 |
 <!-- REPOS:END -->
 
 > *Explore all original builds & live updates on my [Portfolio](https://kaisergrid.github.io/MyWebsite/).*
