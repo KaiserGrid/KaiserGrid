@@ -2,7 +2,6 @@ import json
 import os
 import re
 import urllib.request
-from datetime import datetime
 
 USER = os.getenv("GITHUB_REPOSITORY_OWNER", "KaiserGrid")
 TOKEN = os.getenv("GITHUB_TOKEN", "")
@@ -68,25 +67,16 @@ def format_stack(repo: dict) -> str:
     return " ".join(f"`{item}`" for item in items[:3])
 
 
-def format_date(iso_str: str) -> str:
-    if not iso_str:
-        return "—"
-    dt = datetime.strptime(iso_str[:10], "%Y-%m-%d")
-    return dt.strftime("%b %d, %Y")
-
-
 def build_table(repos: list[dict]) -> str:
     lines = [
-        "| Repository | Summary | Stack | Stars | Updated |",
-        "| :--- | :--- | :--- | :---: | :---: |",
+        "| Repository | Summary | Stack |",
+        "| :--- | :--- | :--- |",
     ]
     for r in repos:
         name = f"[**{r['name']}**]({r['html_url']})"
         summary = clean_md_cell(r.get("description") or "")
         stack = format_stack(r)
-        stars = r.get("stargazers_count", 0)
-        updated = format_date(r.get("pushed_at", ""))
-        lines.append(f"| {name} | {summary} | {stack} | {stars} | {updated} |")
+        lines.append(f"| {name} | {summary} | {stack} |")
     return "\n".join(lines)
 
 
