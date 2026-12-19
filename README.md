@@ -26,15 +26,6 @@ Mechanical & Industrial Engineer bridging **high-precision aerospace manufacturi
 ---
 
 ### Featured Builds
-
-| Project | Summary | Stack |
-| :--- | :--- | :--- |
-| [**DataQuery_AI**](https://github.com/KaiserGrid/DataQuery_AI) | Cross-platform engine that parses spreadsheets into **DuckDB** tables and uses distilled SLMs (**DistilBERT / Gemma2**) for automated schema inference and multi-table relationships. | `Python` `DuckDB` `SLMs` |
-| [**HandTrackingSystem**](https://github.com/KaiserGrid/HandTrackingSystem) | Real-time webcam hand tracking and landmark detection system powered by computer vision. | `Python` `OpenCV` `MediaPipe` |
-| [**MyWebsite**](https://github.com/KaiserGrid/MyWebsite) | Personal portfolio built in a Liquid Glass aesthetic that auto-syncs original committed builds directly from GitHub. | `HTML` `CSS` `JavaScript` |
-
-### Original Builds
-
 <!-- REPOS:START -->
 Showing **8** original committed repositories *(sorted by latest push)*.
 
@@ -50,7 +41,7 @@ Showing **8** original committed repositories *(sorted by latest push)*.
 | [**HandTrackingSystem**](https://github.com/KaiserGrid/HandTrackingSystem) | Using MediaPipe and OpenCV to track hand through camera of any pc | `Source` | 0 | Apr 06, 2021 |
 <!-- REPOS:END -->
 
-> *Explore all original builds & live updates on my [Portfolio](https://kaisergrid.github.io/MyWebsite/).*
+> *Explore all original builds & live updates on my [Portfolio]().*
 
 ---
 
