@@ -40,7 +40,7 @@ Showing **7** original committed repositories *(sorted by latest push)*.
 | [**HandTrackingSystem**](https://github.com/KaiserGrid/HandTrackingSystem) | Using MediaPipe and OpenCV to track hand through camera of any pc | `Source` |
 <!-- REPOS:END -->
 
-> *Explore all original builds & live updates on my [Portfolio]().*
+> *Explore all original builds & live updates on my [Portfolio](https://kaisergrid.github.io/KaiserGrid/).*
 
 ---
 
