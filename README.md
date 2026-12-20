@@ -1,31 +1,64 @@
+<!-- KG-PROFILE-001 · REV 04 · Aerospace Operations × Air-Gapped Applied AI -->
+
 <div align="center">
 
-# Rokala Krishna
+<a href="https://kaisergrid.github.io/KaiserGrid/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="Rokala Krishna — Aerospace Operations × Air-Gapped Applied AI" src="./assets/hero-dark.svg" width="100%" />
+  </picture>
+</a>
 
-**Aerospace Operations × Applied AI & Automation**  
-Senior Executive (Production Planning & Control) at **TATA Boeing Aerospace** · Hyderabad, India
+<br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-KaiserGrid-0A84FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://kaisergrid.github.io/KaiserGrid/)
-[![Medium](https://img.shields.io/badge/Medium-Writing-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@krishna.tech.2say)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rokala-krishna-551490129/)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--7464--7373-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0004-7464-7373)
-[![Email](https://img.shields.io/badge/Email-Contact-30D158?style=for-the-badge&logo=gmail&logoColor=white)](mailto:krishna.tech.2say@gmail.com)
+<p align="center">
+  <a href="https://kaisergrid.github.io/KaiserGrid/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-portfolio-light.svg" /><img alt="Portfolio" src="./assets/nav-portfolio-dark.svg" height="34" /></picture></a>&nbsp;
+  <a href="https://www.linkedin.com/in/rokala-krishna-551490129/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-linkedin-light.svg" /><img alt="LinkedIn" src="./assets/nav-linkedin-dark.svg" height="34" /></picture></a>&nbsp;
+  <a href="https://medium.com/@krishna.tech.2say"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-medium-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-medium-light.svg" /><img alt="Medium" src="./assets/nav-medium-dark.svg" height="34" /></picture></a>&nbsp;
+  <a href="https://orcid.org/0009-0004-7464-7373"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-orcid-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-orcid-light.svg" /><img alt="ORCID" src="./assets/nav-orcid-dark.svg" height="34" /></picture></a>&nbsp;
+  <a href="https://x.com/Krishna2say"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-x-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-x-light.svg" /><img alt="X" src="./assets/nav-x-dark.svg" height="34" /></picture></a>&nbsp;
+  <a href="mailto:krishna.tech.2say@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-email-light.svg" /><img alt="Email" src="./assets/nav-email-dark.svg" height="34" /></picture></a>
+</p>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pipeline-light.svg" />
+  <img alt="System Architecture — From Shop-Floor Reality to Local-First Software" src="./assets/pipeline-dark.svg" width="100%" />
+</picture>
 
 </div>
 
 ---
 
-### About
+### `02 / FLAGSHIP SYSTEMS`
 
-Mechanical & Industrial Engineer bridging **high-precision aerospace manufacturing** with **applied AI, local data systems, and workflow automation**. I build practical tools that turn complex operational data into fast, usable software.
+<p align="center">
+  <a href="https://github.com/KaiserGrid/DatumLens"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-datumlens-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-datumlens-light.svg" /><img alt="DatumLens — Air-gapped GD&T and AS9100D inspection suite" src="./assets/card-datumlens-dark.svg" width="49%" /></picture></a>
+  <a href="https://github.com/KaiserGrid/DataQuery_AI"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-dataquery-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-dataquery-light.svg" /><img alt="DataQuery_AI — Local spreadsheet to DuckDB and ONNX NL2SQL" src="./assets/card-dataquery-dark.svg" width="49%" /></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/KaiserGrid/Still"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-still-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-still-light.svg" /><img alt="Still — Minimalist distraction-free Android launcher" src="./assets/card-still-dark.svg" width="49%" /></picture></a>
+  <a href="https://github.com/KaiserGrid/Liquid-FIles"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-liquidfiles-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-liquidfiles-light.svg" /><img alt="Liquid Files — Modern Material 3 Android file manager" src="./assets/card-liquidfiles-dark.svg" width="49%" /></picture></a>
+</p>
 
-- **Building:** Local SLM pipelines, DuckDB analytics tools, computer vision utilities, and Industry 4.0 automations
-- **Exploring:** Multi-agent orchestration (**CrewAI**), local RAG & **MCP** servers for databases, and cross-platform Python apps
-- **Writing:** Practical guides on AI agents, deep learning fundamentals, and engineering leadership on [Medium](https://medium.com/@krishna.tech.2say)
+<br/>
 
----
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg" />
+  <img alt="Live GitHub Telemetry and Recent Flight Log" src="./assets/telemetry-dark.svg" width="100%" />
+</picture>
+</div>
 
-### Featured Builds
+<details>
+<summary><strong>&nbsp;Inspect Full Original Repository Index (auto-synced every 6h)</strong></summary>
+
+<br/>
+
 <!-- REPOS:START -->
 Showing **8** original committed repositories *(sorted by latest push)*.
 
@@ -34,57 +67,35 @@ Showing **8** original committed repositories *(sorted by latest push)*.
 | [**DatumLens**](https://github.com/KaiserGrid/DatumLens) | Air-gapped, multi-stage engineering drawing extraction, GD&T relation graph & AS9100D inspection suite with Liquid Glas… | `Python` |
 | [**Still**](https://github.com/KaiserGrid/Still) | A minimalist, distraction-free Android home screen launcher engineered for calm daily use, instant keyboard-first navig… | `Kotlin` |
 | [**Liquid-FIles**](https://github.com/KaiserGrid/Liquid-FIles) | Liquid Files is a fast, modern Android file manager built with Kotlin, Jetpack Compose, and Material Design 3 featuring… | `Kotlin` |
-| [**Outskill_GEN_AI_Workshop**](https://github.com/KaiserGrid/Outskill_GEN_AI_Workshop) | _No description added yet._ | `Source` |
-| [**DataQuery_AI**](https://github.com/KaiserGrid/DataQuery_AI) | a cross-platform system enabling users to upload spreadsheet files, which are parsed and converted into DuckDB tables.… | `Python` |
-| [**MathMusic**](https://github.com/KaiserGrid/MathMusic) | A test case to use python & mathmatical equation to create music | `Python` |
-| [**Portable-Python-3.9.13**](https://github.com/KaiserGrid/Portable-Python-3.9.13) | An embedded python with dlib, cmake, opencv, numpy, facenet, facerecognizer , tkinter-embed pre installed.(For Windows… | `Python` |
-| [**HandTrackingSystem**](https://github.com/KaiserGrid/HandTrackingSystem) | Using MediaPipe and OpenCV to track hand through camera of any pc | `Source` |
+| [**Outskill_GEN_AI_Workshop**](https://github.com/KaiserGrid/Outskill_GEN_AI_Workshop) | Companion repository for the Outskill Generative AI Workshop. | `Source` |
+| [**DataQuery_AI**](https://github.com/KaiserGrid/DataQuery_AI) | Cross-platform local spreadsheet-to-DuckDB engine with distilled SLM (DistilBERT/Gemma2) schema inference, relation map… | `Python` |
+| [**MathMusic**](https://github.com/KaiserGrid/MathMusic) | Experimental Python project that synthesizes music using mathematical equations. | `Python` |
+| [**Portable-Python-3.9.13**](https://github.com/KaiserGrid/Portable-Python-3.9.13) | Embedded Windows Python 3.9.13 runtime pre-installed with dlib, CMake, OpenCV, NumPy, FaceNet, face recognition, and Tk… | `Python` |
+| [**HandTrackingSystem**](https://github.com/KaiserGrid/HandTrackingSystem) | Real-time webcam hand-tracking system built with MediaPipe and OpenCV. | `Source` |
 <!-- REPOS:END -->
 
-> *Explore all original builds & live updates on my [Portfolio](https://kaisergrid.github.io/KaiserGrid/).*
+> *Full interactive catalog available on the [**KaiserGrid Portfolio**](https://kaisergrid.github.io/KaiserGrid/).*
+
+</details>
 
 ---
 
-### Core Stack
+### `04 / FIELD DISPATCHES`
 
-<p>
-  <strong>AI & Data</strong><br/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/CrewAI-111827?style=flat-square" alt="CrewAI" />
-  <img src="https://img.shields.io/badge/Local_RAG_%26_MCP-0A84FF?style=flat-square" alt="Local RAG and MCP" />
-</p>
+| Date | Dispatch | Focus |
+| :--- | :--- | :--- |
+| `2026-07` | [**You’re Being Promoted to Failure. It’s Called the Peter Principle.**](https://medium.com/@krishna.tech.2say/youre-being-promoted-to-failure-it-s-called-the-peter-principle-2d5a6a532e62) | `Leadership` |
+| `2025-11` | [**Unlock AI Superpowers: Build Your First Autonomous Agent Team with CrewAI**](https://medium.com/@krishna.tech.2say/unlock-ai-superpowers-build-your-first-autonomous-agent-team-with-crewai-bb15c6ed7518) | `AI Agents` |
+| `2025-11` | [**What is TensorFlow? Learn AI & ML Basics in 5 Minutes**](https://medium.com/@krishna.tech.2say/what-is-tensorflow-learn-ai-ml-basics-in-5-minutes-4b22d111a23d) | `ML Basics` |
+| `2025-11` | [**Digital Dilution: Unmasking the AI-Powered Era of Fake Thought Leadership**](https://medium.com/@krishna.tech.2say/digital-dilution-unmasking-the-ai-powered-era-of-fake-thought-leadership-6b5785da88a4) | `AI Culture` |
 
-<p>
-  <strong>Vision, Apps & Automation</strong><br/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square" alt="MediaPipe" />
-  <img src="https://img.shields.io/badge/Kivy_/_Android-3DDC84?style=flat-square&logo=android&logoColor=black" alt="Kivy and Android" />
-  <img src="https://img.shields.io/badge/Google_Apps_Script-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Apps Script" />
-  <img src="https://img.shields.io/badge/HTML5_/_CSS3_/_JS-1F2937?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="Web" />
-</p>
-
----
-
-### Selected Writing
-
-- [Unlock AI Superpowers: Build Your First Autonomous Agent Team with CrewAI](https://medium.com/@krishna.tech.2say)
-- [What is TensorFlow? Learn AI & ML Basics in 5 Minutes](https://medium.com/@krishna.tech.2say)
-- [You’re Being Promoted to Failure. It’s Called the Peter Principle.](https://medium.com/@krishna.tech.2say)
-
----
-
-### GitHub Activity
+<br/>
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KaiserGrid&show_icons=true&hide_border=true&theme=transparent&title_color=0A84FF&icon_color=0A84FF&text_color=8B949E" alt="KaiserGrid GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KaiserGrid&layout=compact&hide_border=true&theme=transparent&title_color=0A84FF&text_color=8B949E" alt="KaiserGrid Top Languages" />
-</div>
-
----
-
-<div align="center">
-  <sub>Open to collaborations in Applied AI, Data Tooling, and Industry 4.0 · <a href="https://x.com/Krishna2say">@Krishna2say</a></sub>
+<a href="mailto:krishna.tech.2say@gmail.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" /><img alt="Open for collaboration — KG-PROFILE-001" src="./assets/footer-dark.svg" width="100%" />
+  </picture>
+</a>
 </div>

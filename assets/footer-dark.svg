@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="92" viewBox="0 0 920 92" role="img" aria-label="Open for collaboration — KaiserGrid">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#070A10"/>
+      <stop offset="100%" stop-color="#0C1220"/>
+    </linearGradient>
+    <linearGradient id="fspec" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.22)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.03)"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="904" height="76" rx="14" fill="url(#fbg)" stroke="url(#fspec)" stroke-width="1.1"/>
+  <circle cx="38" cy="36" r="4" fill="#30D158">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="52" y="39.5" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="10.2" font-weight="700" fill="#F4F7FB" letter-spacing="1.4">STATUS: OPEN FOR COLLABORATION</text>
+  <text x="52" y="60" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.2" fill="#9BA8BC">Applied AI  ·  Local Data Tooling  ·  Aerospace &amp; Industry 4.0 Automation  ·  Technical Writing</text>
+  <line x1="650" y1="22" x2="650" y2="70" stroke="#1A2538" stroke-width="1"/>
+  <text x="884" y="39" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="9.5" font-weight="700" fill="#38BDF8" text-anchor="end" letter-spacing="1.2">END OF SHEET</text>
+  <text x="884" y="59" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="9" fill="#5E6E85" text-anchor="end" letter-spacing="1">KG-PROFILE-001 · REV 04 · @KRISHNA2SAY</text>
+</svg>

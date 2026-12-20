@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="258" viewBox="0 0 920 258" role="img" aria-label="System Architecture — From Shop-Floor Reality to Local-First Software">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F3F7FC"/>
+      <stop offset="100%" stop-color="#E6EEF8"/>
+    </linearGradient>
+    <linearGradient id="pspec" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.95)"/>
+      <stop offset="100%" stop-color="rgba(15,23,42,0.04)"/>
+    </linearGradient>
+    <path id="bus1" d="M 298 135 L 329 135"/>
+    <path id="bus2" d="M 591 135 L 622 135"/>
+    <clipPath id="pclip"><rect x="8" y="8" width="904" height="242" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#pclip)">
+    <rect x="8" y="8" width="904" height="242" rx="16" fill="url(#pbg)"/>
+    <!-- Section header -->
+    <text x="36" y="38" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="9.5" font-weight="700" fill="#0066CC" letter-spacing="1.8">01 / ARCHITECTURE</text>
+    <text x="884" y="38" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="9.5" fill="#64748B" text-anchor="end" letter-spacing="1.2">OPERATIONAL DATA  →  LOCAL-FIRST SOFTWARE</text>
+    <line x1="36" y1="47" x2="884" y2="47" stroke="#D5DFEC" stroke-width="0.9"/>
+
+    <!-- Orthogonal bus connectors & animated data pulses -->
+    <line x1="298" y1="135" x2="329" y2="135" stroke="#C5D4E6" stroke-width="2.2"/>
+    <polygon points="325,131 331,135 325,139" fill="#0066CC"/>
+    <circle r="3.2" fill="#B45309">
+      <animateMotion dur="1.8s" repeatCount="indefinite" path="M 298 135 L 329 135"/>
+    </circle>
+
+    <line x1="591" y1="135" x2="622" y2="135" stroke="#C5D4E6" stroke-width="2.2"/>
+    <polygon points="618,131 624,135 618,139" fill="#15803D"/>
+    <circle r="3.2" fill="#0284C7">
+      <animateMotion dur="1.8s" begin="0.9s" repeatCount="indefinite" path="M 591 135 L 622 135"/>
+    </circle>
+
+    
+    <g>
+      <rect x="36" y="58" width="262" height="154" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <line x1="54" y1="58" x2="146" y2="58" stroke="#B45309" stroke-width="2" stroke-linecap="round"/>
+      <text x="54" y="81" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="9" font-weight="700" fill="#B45309" letter-spacing="1.4">01 / DOMAIN INPUT</text>
+      <text x="54" y="99" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A" letter-spacing="-0.2">AEROSPACE &amp; OPS</text>
+      <line x1="54" y1="106" x2="280" y2="106" stroke="#D5DFEC" stroke-width="0.9"/>
+      <circle cx="56" cy="117" r="2.2" fill="#B45309" opacity="0.9"/><text x="67" y="120.8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#475569">AS9100D / AS9102 Drawings</text><circle cx="56" cy="138" r="2.2" fill="#B45309" opacity="0.9"/><text x="67" y="141.8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#475569">GD&amp;T Tolerances &amp; BOMs</text><circle cx="56" cy="159" r="2.2" fill="#B45309" opacity="0.9"/><text x="67" y="162.8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#475569">ERP &amp; PPC Spreadsheets</text><circle cx="56" cy="180" r="2.2" fill="#B45309" opacity="0.9"/><text x="67" y="183.8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Shop-Floor Workflows</text>
+    </g>
+    <g>
+      <rect x="329" y="58" width="262" height="154" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <line x1="347" y1="58" x2="439" y2="58" stroke="#0066CC" stroke-width="2" stroke-linecap="round"/>
+      <text x="347" y="81" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="9" font-weight="700" fill="#0066CC" letter-spacing="1.4">02 / AIR-GAPPED CORE</text>
+      <text x="347" y="99" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A" letter-spacing="-0.2">LOCAL ENGINE</text>
+      <line x1="347" y1="106" x2="573" y2="106" stroke="#D5DFEC" stroke-width="0.9"/>
+      <circle cx="349" cy="117" r="2.2" fill="#0066CC" opacity="0.9"/><text x="360" y="120.8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#475569">48px Hybrid Vector Tiling</text><circle cx="349" cy="138" r="2.2" fill="#0066CC" opacity="0.9"/><text x="360" y="141.8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#475569">DuckDB + ONNX NL2SQL</text><circle cx="349" cy="159" r="2.2" fill="#0066CC" opacity="0.9"/><text x="360" y="162.8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#475569">SLMs · CrewAI · RAG · MCP</text><circle cx="349" cy="180" r="2.2" fill="#0066CC" opacity="0.9"/><text x="360" y="183.8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Zero Cloud · CPU-Native</text>
+    </g>
+    <g>
+      <rect x="622" y="58" width="262" height="154" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <line x1="640" y1="58" x2="732" y2="58" stroke="#15803D" stroke-width="2" stroke-linecap="round"/>
+      <text x="640" y="81" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="9" font-weight="700" fill="#15803D" letter-spacing="1.4">03 / SHIPPED CRAFT</text>
+      <text x="640" y="99" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A" letter-spacing="-0.2">PRODUCTION OUTPUT</text>
+      <line x1="640" y1="106" x2="866" y2="106" stroke="#D5DFEC" stroke-width="0.9"/>
+      <circle cx="642" cy="117" r="2.2" fill="#15803D" opacity="0.9"/><text x="653" y="120.8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#475569">DatumLens HITL Suite</text><circle cx="642" cy="138" r="2.2" fill="#15803D" opacity="0.9"/><text x="653" y="141.8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#475569">DataQuery_AI Desktop</text><circle cx="642" cy="159" r="2.2" fill="#15803D" opacity="0.9"/><text x="653" y="162.8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Still &amp; Liquid Files</text><circle cx="642" cy="180" r="2.2" fill="#15803D" opacity="0.9"/><text x="653" y="183.8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Medium Field Dispatches</text>
+    </g>
+
+    <!-- Bottom capability bar -->
+    <line x1="36" y1="226" x2="884" y2="226" stroke="#D5DFEC" stroke-width="0.8"/>
+    <text x="460" y="241" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="8.8" fill="#64748B" text-anchor="middle" letter-spacing="1.3">STACK:  PYTHON · DUCKDB · ONNX · OPENCV · MEDIAPIPE · TENSORFLOW · CREWAI · MCP · KOTLIN · COMPOSE · APPS SCRIPT</text>
+  </g>
+  <rect x="8.5" y="8.5" width="903" height="241" rx="16" fill="none" stroke="url(#pspec)" stroke-width="1.1"/>
+</svg>

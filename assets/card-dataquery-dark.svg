@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="452" height="220" viewBox="0 0 452 220" role="img" aria-label="DataQuery_AI — Privacy-first desktop engine turning local">
+  <defs>
+    <linearGradient id="cbg_dq_dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1320"/>
+      <stop offset="100%" stop-color="#070A10"/>
+    </linearGradient>
+    <radialGradient id="cglow_dq_dark" cx="86%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.19"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cspec_dq_dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.22)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.03)"/>
+    </linearGradient>
+    <clipPath id="cclip_dq_dark"><rect x="1" y="1" width="450" height="218" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#cclip_dq_dark)">
+    <rect x="1" y="1" width="450" height="218" rx="16" fill="url(#cbg_dq_dark)"/>
+    <rect x="1" y="1" width="450" height="218" fill="url(#cglow_dq_dark)"/>
+    <line x1="22" y1="1.5" x2="112" y2="1.5" stroke="#F59E0B" stroke-width="2.2" stroke-linecap="round"/>
+
+    <!-- Header tag -->
+    <text x="22" y="28" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="9" font-weight="700" fill="#F59E0B" letter-spacing="1.4">FLAGSHIP 02 · LOCAL ANALYTICS</text>
+    <text x="430" y="28" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="8.8" font-weight="700" fill="#F59E0B" text-anchor="end" letter-spacing="1">★ 2 STARS</text>
+
+    <!-- Title & description -->
+    <text x="22" y="66" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#F4F7FB" letter-spacing="-0.5">DataQuery_AI</text>
+    <text x="22" y="96" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.2" fill="#9BA8BC">Privacy-first desktop engine turning local</text>
+    <text x="22" y="114" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.2" fill="#9BA8BC">CSV/XLSX sheets into DuckDB + ONNX NL2SQL.</text>
+
+    <!-- Bespoke animated micro-schematic on right -->
+    
+    <g transform="translate(292, 46)">
+      <rect x="0" y="0" width="138" height="104" rx="10" fill="#0C1220" stroke="#223047" stroke-width="1"/>
+      <!-- Mini CSV grid -->
+      <g transform="translate(12, 24)">
+        <rect x="0" y="0" width="32" height="38" rx="3" fill="#0D1320" stroke="#3B5278" stroke-width="1"/>
+        <line x1="0" y1="10" x2="32" y2="10" stroke="#38BDF8" stroke-width="1"/>
+        <line x1="14" y1="10" x2="14" y2="38" stroke="#1A2538" stroke-width="0.9"/>
+        <line x1="0" y1="20" x2="32" y2="20" stroke="#1A2538" stroke-width="0.9"/>
+        <line x1="0" y1="29" x2="32" y2="29" stroke="#1A2538" stroke-width="0.9"/>
+        <text x="16" y="50" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="6.8" fill="#5E6E85" text-anchor="middle">XLSX</text>
+      </g>
+      <!-- Connector & pulse -->
+      <line x1="46" y1="43" x2="64" y2="43" stroke="#1F304A" stroke-width="1.6"/>
+      <circle r="2.4" fill="#F59E0B">
+        <animateMotion dur="2s" repeatCount="indefinite" path="M 46 43 L 64 43"/>
+      </circle>
+      <!-- DuckDB stacked cylinder -->
+      <g transform="translate(65, 22)">
+        <ellipse cx="16" cy="8" rx="15" ry="5.5" fill="rgba(245,158,11,0.14)" stroke="#F59E0B" stroke-width="1.2"/>
+        <path d="M 1 8 L 1 28 A 15 5.5 0 0 0 31 28 L 31 8" fill="#0D1320" stroke="#F59E0B" stroke-width="1.2"/>
+        <path d="M 1 18 A 15 5.5 0 0 0 31 18" fill="none" stroke="#F59E0B" stroke-width="0.9" opacity="0.7"/>
+        <ellipse cx="16" cy="8" rx="15" ry="5.5" fill="rgba(245,158,11,0.14)" stroke="#F59E0B" stroke-width="1.2"/>
+        <text x="16" y="52" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="6.8" fill="#F59E0B" text-anchor="middle">DuckDB</text>
+      </g>
+      <!-- Connector & SQL box -->
+      <line x1="98" y1="43" x2="108" y2="43" stroke="#1F304A" stroke-width="1.6"/>
+      <rect x="108" y="31" width="20" height="24" rx="4" fill="rgba(48,209,88,0.15)" stroke="#30D158" stroke-width="1.1"/>
+      <text x="118" y="45.5" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="6.2" font-weight="700" fill="#30D158" text-anchor="middle">SQL</text>
+      <text x="12" y="94" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="7.2" fill="#5E6E85">&gt; NL2SQL · 100% LOCAL</text>
+    </g>
+
+    <!-- Divider & chips -->
+    <line x1="22" y1="164" x2="430" y2="164" stroke="#1A2538" stroke-width="0.9"/>
+    <rect x="22" y="178" width="57" height="22" rx="11" fill="#111A2B" stroke="#253652" stroke-width="0.9"/><text x="50.5" y="192.4" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="8.8" font-weight="600" fill="#9BA8BC" text-anchor="middle" letter-spacing="0.6">DUCKDB</text><rect x="86.0" y="178" width="56" height="22" rx="11" fill="#111A2B" stroke="#253652" stroke-width="0.9"/><text x="114.0" y="192.4" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="8.8" font-weight="600" fill="#9BA8BC" text-anchor="middle" letter-spacing="0.6">ONNX</text><rect x="149.0" y="178" width="70" height="22" rx="11" fill="#111A2B" stroke="#253652" stroke-width="0.9"/><text x="184.0" y="192.4" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="8.8" font-weight="600" fill="#9BA8BC" text-anchor="middle" letter-spacing="0.6">ELECTRON</text>
+    <text x="430" y="193" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="11" font-weight="700" fill="#F59E0B" text-anchor="end">OPEN ↗</text>
+  </g>
+  <rect x="1.5" y="1.5" width="449" height="217" rx="16" fill="none" stroke="url(#cspec_dq_dark)" stroke-width="1.1"/>
+</svg>

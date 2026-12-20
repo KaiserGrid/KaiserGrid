@@ -1,0 +1,216 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="328" viewBox="0 0 920 328" role="img" aria-label="Rokala Krishna — Aerospace Operations × Air-Gapped Applied AI">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070A10"/>
+      <stop offset="100%" stop-color="#0C1220"/>
+    </linearGradient>
+    <radialGradient id="orbA" cx="79%" cy="44%" r="36%">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbB" cx="14%" cy="18%" r="40%">
+      <stop offset="0%" stop-color="#7C5CFF" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#7C5CFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbC" cx="42%" cy="94%" r="34%">
+      <stop offset="0%" stop-color="#30D158" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#30D158" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="specBorder" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.22)"/>
+      <stop offset="50%" stop-color="#223047"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.03)"/>
+    </linearGradient>
+    <linearGradient id="wordmark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F4F7FB"/>
+      <stop offset="78%" stop-color="#F4F7FB"/>
+      <stop offset="100%" stop-color="#0A84FF"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0A84FF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="gridMin" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#111827" stroke-width="0.6"/>
+    </pattern>
+    <pattern id="gridMaj" width="100" height="100" patternUnits="userSpaceOnUse">
+      <rect width="100" height="100" fill="url(#gridMin)"/>
+      <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#1A2538" stroke-width="0.9"/>
+    </pattern>
+    <clipPath id="sheetClip">
+      <rect x="8" y="8" width="904" height="312" rx="18"/>
+    </clipPath>
+    <style>
+      .pulse { animation: pulse 2.8s ease-in-out infinite; }
+      .spin-cw { transform-origin: 735px 148px; animation: spinCW 34s linear infinite; }
+      .spin-ccw { transform-origin: 735px 148px; animation: spinCCW 22s linear infinite; }
+      .radar { transform-origin: 735px 148px; animation: spinCW 10s linear infinite; }
+      .scan { animation: scan 9s ease-in-out infinite; }
+      @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes scan { 0% { transform: translateX(-120px); opacity: 0; } 12% { opacity: 1; } 88% { opacity: 1; } 100% { transform: translateX(960px); opacity: 0; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#sheetClip)">
+    <!-- Canvas & ambient Liquid Glass orbs -->
+    <rect x="8" y="8" width="904" height="312" rx="18" fill="url(#bg)"/>
+    <rect x="8" y="8" width="904" height="312" fill="url(#gridMaj)" opacity="0.85"/>
+    <rect x="8" y="8" width="904" height="312" fill="url(#orbA)"/>
+    <rect x="8" y="8" width="904" height="312" fill="url(#orbB)"/>
+    <rect x="8" y="8" width="904" height="312" fill="url(#orbC)"/>
+
+    <!-- Subtle moving blueprint scan beam -->
+    <g class="scan">
+      <rect x="0" y="28" width="84" height="260" fill="url(#sweep)"/>
+      <line x1="84" y1="28" x2="84" y2="288" stroke="#38BDF8" stroke-width="0.9" opacity="0.35"/>
+    </g>
+
+    <!-- Engineering drawing inner frame & zone ticks -->
+    <rect x="28" y="28" width="864" height="272" fill="none" stroke="#1F2D45" stroke-width="1"/>
+    <line x1="8" y1="28" x2="912" y2="28" stroke="#1F2D45" stroke-width="0.7" opacity="0.55"/>
+    <line x1="28" y1="8" x2="28" y2="320" stroke="#1F2D45" stroke-width="0.7" opacity="0.55"/>
+    <text x="110" y="20" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="8.5" fill="#5E6E85" text-anchor="middle" letter-spacing="1.5">A</text><line x1="180" y1="10" x2="180" y2="26" stroke="#1F2D45" stroke-width="0.8"/><text x="250" y="20" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="8.5" fill="#5E6E85" text-anchor="middle" letter-spacing="1.5">B</text><line x1="320" y1="10" x2="320" y2="26" stroke="#1F2D45" stroke-width="0.8"/><text x="390" y="20" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="8.5" fill="#5E6E85" text-anchor="middle" letter-spacing="1.5">C</text><line x1="460" y1="10" x2="460" y2="26" stroke="#1F2D45" stroke-width="0.8"/><text x="530" y="20" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="8.5" fill="#5E6E85" text-anchor="middle" letter-spacing="1.5">D</text><line x1="600" y1="10" x2="600" y2="26" stroke="#1F2D45" stroke-width="0.8"/><text x="670" y="20" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="8.5" fill="#5E6E85" text-anchor="middle" letter-spacing="1.5">E</text><line x1="740" y1="10" x2="740" y2="26" stroke="#1F2D45" stroke-width="0.8"/><text x="810" y="20" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="8.5" fill="#5E6E85" text-anchor="middle" letter-spacing="1.5">F</text>
+    <text x="19" y="80" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="8.5" fill="#5E6E85" text-anchor="middle" dominant-baseline="middle">01</text><text x="19" y="165" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="8.5" fill="#5E6E85" text-anchor="middle" dominant-baseline="middle">02</text><text x="19" y="250" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="8.5" fill="#5E6E85" text-anchor="middle" dominant-baseline="middle">03</text>
+
+    <!-- Corner registration crosshairs -->
+    <g stroke="#0A84FF" stroke-width="1.2" opacity="0.7">
+      <path d="M 38 46 L 38 38 L 46 38"/>
+      <path d="M 882 46 L 882 38 L 874 38"/>
+      <path d="M 38 282 L 38 290 L 46 290"/>
+    </g>
+
+    <!-- RIGHT: Animated Avionics Datum Reticle -->
+    <g>
+      <circle cx="735" cy="148" r="108" fill="none" stroke="#223047" stroke-width="0.9"/>
+      <circle cx="735" cy="148" r="82" fill="none" stroke="#223047" stroke-width="0.7" stroke-dasharray="3 5"/>
+      <circle cx="735" cy="148" r="54" fill="none" stroke="#0A84FF" stroke-width="1" opacity="0.32"/>
+      <circle cx="735" cy="148" r="24" fill="rgba(10,132,255,0.16)" stroke="#0A84FF" stroke-width="1.1"/>
+      <line x1="829.0" y1="148.0" x2="839.0" y2="148.0" stroke="#0A84FF" stroke-width="1.4" opacity="0.85"/>
+    <line x1="832.5" y1="165.2" x2="837.4" y2="166.1" stroke="#5E6E85" stroke-width="0.8" opacity="0.28"/>
+    <line x1="828.0" y1="181.9" x2="832.7" y2="183.6" stroke="#5E6E85" stroke-width="0.8" opacity="0.28"/>
+    <line x1="816.4" y1="195.0" x2="825.1" y2="200.0" stroke="#5E6E85" stroke-width="1.4" opacity="0.55"/>
+    <line x1="810.8" y1="211.6" x2="814.7" y2="214.8" stroke="#5E6E85" stroke-width="0.8" opacity="0.28"/>
+    <line x1="798.6" y1="223.8" x2="801.8" y2="227.7" stroke="#5E6E85" stroke-width="0.8" opacity="0.28"/>
+    <line x1="782.0" y1="229.4" x2="787.0" y2="238.1" stroke="#5E6E85" stroke-width="1.4" opacity="0.55"/>
+    <line x1="768.9" y1="241.0" x2="770.6" y2="245.7" stroke="#5E6E85" stroke-width="0.8" opacity="0.28"/>
+    <line x1="752.2" y1="245.5" x2="753.1" y2="250.4" stroke="#5E6E85" stroke-width="0.8" opacity="0.28"/>
+    <line x1="735.0" y1="242.0" x2="735.0" y2="252.0" stroke="#0A84FF" stroke-width="1.4" opacity="0.85"/>
+    <line x1="717.8" y1="245.5" x2="716.9" y2="250.4" stroke="#5E6E85" stroke-width="0.8" opacity="0.28"/>
+    <line x1="701.1" y1="241.0" x2="699.4" y2="245.7" stroke="#5E6E85" stroke-width="0.8" opacity="0.28"/>
+    <line x1="688.0" y1="229.4" x2="683.0" y2="238.1" stroke="#5E6E85" stroke-width="1.4" opacity="0.55"/>
+    <line x1="671.4" y1="223.8" x2="668.2" y2="227.7" stroke="#5E6E85" stroke-width="0.8" opacity="0.28"/>
+    <line x1="659.2" y1="211.6" x2="655.3" y2="214.8" stroke="#5E6E85" stroke-width="0.8" opacity="0.28"/>
+    <line x1="653.6" y1="195.0" x2="644.9" y2="200.0" stroke="#5E6E85" stroke-width="1.4" opacity="0.55"/>
+    <line x1="642.0" y1="181.9" x2="637.3" y2="183.6" stroke="#5E6E85" stroke-width="0.8" opacity="0.28"/>
+    <line x1="637.5" y1="165.2" x2="632.6" y2="166.1" stroke="#5E6E85" stroke-width="0.8" opacity="0.28"/>
+    <line x1="641.0" y1="148.0" x2="631.0" y2="148.0" stroke="#0A84FF" stroke-width="1.4" opacity="0.85"/>
+    <line x1="637.5" y1="130.8" x2="632.6" y2="129.9" stroke="#5E6E85" stroke-width="0.8" opacity="0.28"/>
+    <line x1="642.0" y1="114.1" x2="637.3" y2="112.4" stroke="#5E6E85" stroke-width="0.8" opacity="0.28"/>
+    <line x1="653.6" y1="101.0" x2="644.9" y2="96.0" stroke="#5E6E85" stroke-width="1.4" opacity="0.55"/>
+    <line x1="659.2" y1="84.4" x2="655.3" y2="81.2" stroke="#5E6E85" stroke-width="0.8" opacity="0.28"/>
+    <line x1="671.4" y1="72.2" x2="668.2" y2="68.3" stroke="#5E6E85" stroke-width="0.8" opacity="0.28"/>
+    <line x1="688.0" y1="66.6" x2="683.0" y2="57.9" stroke="#5E6E85" stroke-width="1.4" opacity="0.55"/>
+    <line x1="701.1" y1="55.0" x2="699.4" y2="50.3" stroke="#5E6E85" stroke-width="0.8" opacity="0.28"/>
+    <line x1="717.8" y1="50.5" x2="716.9" y2="45.6" stroke="#5E6E85" stroke-width="0.8" opacity="0.28"/>
+    <line x1="735.0" y1="54.0" x2="735.0" y2="44.0" stroke="#0A84FF" stroke-width="1.4" opacity="0.85"/>
+    <line x1="752.2" y1="50.5" x2="753.1" y2="45.6" stroke="#5E6E85" stroke-width="0.8" opacity="0.28"/>
+    <line x1="768.9" y1="55.0" x2="770.6" y2="50.3" stroke="#5E6E85" stroke-width="0.8" opacity="0.28"/>
+    <line x1="782.0" y1="66.6" x2="787.0" y2="57.9" stroke="#5E6E85" stroke-width="1.4" opacity="0.55"/>
+    <line x1="798.6" y1="72.2" x2="801.8" y2="68.3" stroke="#5E6E85" stroke-width="0.8" opacity="0.28"/>
+    <line x1="810.8" y1="84.4" x2="814.7" y2="81.2" stroke="#5E6E85" stroke-width="0.8" opacity="0.28"/>
+    <line x1="816.4" y1="101.0" x2="825.1" y2="96.0" stroke="#5E6E85" stroke-width="1.4" opacity="0.55"/>
+    <line x1="828.0" y1="114.1" x2="832.7" y2="112.4" stroke="#5E6E85" stroke-width="0.8" opacity="0.28"/>
+    <line x1="832.5" y1="130.8" x2="837.4" y2="129.9" stroke="#5E6E85" stroke-width="0.8" opacity="0.28"/>
+
+      <!-- Radar sweep wedge -->
+      <g class="radar">
+        <path d="M 735 148 L 735 52 A 96 96 0 0 1 803 80 Z" fill="#0A84FF" opacity="0.16"/>
+        <line x1="735" y1="148" x2="735" y2="52" stroke="#38BDF8" stroke-width="1.3" opacity="0.8"/>
+      </g>
+
+      <!-- Counter-rotating calibration arcs -->
+      <g class="spin-cw">
+        <circle cx="735" cy="148" r="72" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-dasharray="28 84 12 68 42 220" stroke-linecap="round" opacity="0.75"/>
+      </g>
+      <g class="spin-ccw">
+        <circle cx="735" cy="148" r="44" fill="none" stroke="#30D158" stroke-width="1.5" stroke-dasharray="18 52 8 60 28 110" stroke-linecap="round" opacity="0.75"/>
+      </g>
+
+      <!-- Crosshairs & center datum diamond -->
+      <line x1="612" y1="148" x2="858" y2="148" stroke="#3B5278" stroke-width="0.8" stroke-dasharray="4 6"/>
+      <line x1="735" y1="36" x2="735" y2="256" stroke="#3B5278" stroke-width="0.8" stroke-dasharray="4 6"/>
+      <polygon points="735,139 744,148 735,157 726,148" fill="none" stroke="#F4F7FB" stroke-width="1.3"/>
+      <circle cx="735" cy="148" r="2.8" fill="#30D158" class="pulse"/>
+
+      <!-- Callout leader annotations -->
+      <g font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="8.5" fill="#5E6E85">
+        <polyline points="810,82 830,62 878,62" fill="none" stroke="#3B5278" stroke-width="0.9"/>
+        <text x="878" y="57" text-anchor="end" fill="#38BDF8" letter-spacing="0.8">DATUM A-B-C</text>
+        <polyline points="661,212 640,232 586,232" fill="none" stroke="#3B5278" stroke-width="0.9"/>
+        <text x="586" y="227" text-anchor="start" fill="#9BA8BC" letter-spacing="0.6">17.3850°N 78.4867°E</text>
+        <text x="735" y="274" text-anchor="middle" fill="#5E6E85" letter-spacing="1.2">ZERO-CLOUD · CPU-NATIVE</text>
+      </g>
+    </g>
+
+    <!-- LEFT: Eyebrow status pill -->
+    <g transform="translate(56, 56)">
+      <rect x="0" y="0" width="298" height="24" rx="12" fill="rgba(255,255,255,0.09)" stroke="#223047" stroke-width="1"/>
+      <circle cx="14" cy="12" r="3.4" fill="#30D158" class="pulse"/>
+      <text x="26" y="15.5" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="9.5" fill="#9BA8BC" letter-spacing="1.2">AIR-GAPPED  ·  SYS.ACTIVE  ·  HYDERABAD, IN</text>
+    </g>
+
+    <!-- Main architectural wordmark -->
+    <text x="56" y="138" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" fill="url(#wordmark)" letter-spacing="-1.2">ROKALA KRISHNA</text>
+
+    <!-- Sharp positioning line -->
+    <text x="56" y="172" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="500" fill="#9BA8BC">
+      Aerospace Operations <tspan fill="#0A84FF" font-weight="700">×</tspan> Air-Gapped Applied AI
+    </text>
+    <text x="56" y="196" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5E6E85">
+      Senior Executive (Production Planning &amp; Control) · TATA Boeing Aerospace
+    </text>
+
+    <!-- Authentic ASME Y14.5 GD&T Feature Control Frame -->
+    <g transform="translate(56, 222)">
+      <rect x="0" y="0" width="248" height="32" rx="4" fill="#0D1320" stroke="#0A84FF" stroke-width="1.2"/>
+      <!-- Cell 1: True Position symbol -->
+      <line x1="36" y1="0" x2="36" y2="32" stroke="#0A84FF" stroke-width="1"/>
+      <circle cx="18" cy="16" r="7" fill="none" stroke="#38BDF8" stroke-width="1.3"/>
+      <line x1="8" y1="16" x2="28" y2="16" stroke="#38BDF8" stroke-width="1.1"/>
+      <line x1="18" y1="6" x2="18" y2="26" stroke="#38BDF8" stroke-width="1.1"/>
+      <!-- Cell 2: Tolerance -->
+      <line x1="118" y1="0" x2="118" y2="32" stroke="#0A84FF" stroke-width="1"/>
+      <text x="77" y="20.5" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="12.5" font-weight="700" fill="#F4F7FB" text-anchor="middle">∅ 0.01</text>
+      <!-- Cell 3-5: Datums A | B | C -->
+      <line x1="161" y1="0" x2="161" y2="32" stroke="#0A84FF" stroke-width="1"/>
+      <line x1="204" y1="0" x2="204" y2="32" stroke="#0A84FF" stroke-width="1"/>
+      <text x="139.5" y="20.5" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="12.5" font-weight="700" fill="#F59E0B" text-anchor="middle">A</text>
+      <text x="182.5" y="20.5" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="12.5" font-weight="700" fill="#30D158" text-anchor="middle">B</text>
+      <text x="226" y="20.5" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="12.5" font-weight="700" fill="#8B5CF6" text-anchor="middle">C</text>
+
+      <!-- Legend beside frame -->
+      <text x="262" y="13" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="8.8" fill="#5E6E85" letter-spacing="1.1">A: AEROSPACE</text>
+      <text x="262" y="26" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="8.8" fill="#5E6E85" letter-spacing="1.1">B: LOCAL AI  ·  C: CRAFT</text>
+    </g>
+
+    <!-- Bottom CAD Title Block -->
+    <g transform="translate(28, 272)">
+      <line x1="0" y1="0" x2="864" y2="0" stroke="#1F2D45" stroke-width="1"/>
+      <line x1="172" y1="0" x2="172" y2="28" stroke="#1F2D45" stroke-width="0.9"/>
+      <line x1="340" y1="0" x2="340" y2="28" stroke="#1F2D45" stroke-width="0.9"/>
+      <line x1="482" y1="0" x2="482" y2="28" stroke="#1F2D45" stroke-width="0.9"/>
+      <line x1="654" y1="0" x2="654" y2="28" stroke="#1F2D45" stroke-width="0.9"/>
+      <text x="14" y="17.5" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="9" fill="#5E6E85" letter-spacing="1">DWG: <tspan fill="#9BA8BC">KG-PROFILE-001</tspan></text>
+      <text x="186" y="17.5" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="9" fill="#5E6E85" letter-spacing="1">STD: <tspan fill="#9BA8BC">ASME Y14.5 / AS9100D</tspan></text>
+      <text x="354" y="17.5" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="9" fill="#5E6E85" letter-spacing="1">REV: <tspan fill="#38BDF8">04</tspan></text>
+      <text x="496" y="17.5" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="9" fill="#5E6E85" letter-spacing="1">MODE: <tspan fill="#30D158">LOCAL-FIRST</tspan></text>
+      <text x="850" y="17.5" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="9" fill="#5E6E85" text-anchor="end" letter-spacing="1">GITHUB.COM/<tspan fill="#F4F7FB">KAISERGRID</tspan></text>
+    </g>
+  </g>
+
+  <!-- Outer specular border -->
+  <rect x="8.5" y="8.5" width="903" height="311" rx="18" fill="none" stroke="url(#specBorder)" stroke-width="1.2"/>
+</svg>

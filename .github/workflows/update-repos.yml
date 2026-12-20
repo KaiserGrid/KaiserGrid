@@ -1,4 +1,4 @@
-name: Update Dynamic Repos Table
+name: Update Dynamic Repos Table & Telemetry SVGs
 
 on:
   schedule:
@@ -20,18 +20,18 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate original repositories table
+      - name: Generate original repositories table and live telemetry SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 .github/scripts/update_readme.py
 
-      - name: Commit and push updated README.md
+      - name: Commit and push updated profile artifacts
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
+          git add README.md assets/telemetry-dark.svg assets/telemetry-light.svg
           if ! git diff --cached --quiet; then
-            git commit -m "chore: update dynamic repositories table"
+            git commit -m "chore: refresh live telemetry SVGs & repository index"
             git push
           else
             echo "No changes to commit."

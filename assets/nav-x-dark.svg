@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="34" viewBox="0 0 72 34" role="img" aria-label="X">
+  <rect x="0.75" y="0.75" width="70.5" height="32.5" rx="16.25" fill="#111A2B" stroke="#253652" stroke-width="1.1"/>
+  <circle cx="17" cy="17" r="3.4" fill="#8B5CF6"/>
+  <text x="42.0" y="20.6" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="10.2" font-weight="600" fill="#F4F7FB" text-anchor="middle" letter-spacing="1.1">X</text>
+</svg>
