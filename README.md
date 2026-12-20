@@ -27,10 +27,11 @@ Mechanical & Industrial Engineer bridging **high-precision aerospace manufacturi
 
 ### Featured Builds
 <!-- REPOS:START -->
-Showing **7** original committed repositories *(sorted by latest push)*.
+Showing **8** original committed repositories *(sorted by latest push)*.
 
 | Repository | Summary | Stack |
 | :--- | :--- | :--- |
+| [**DatumLens**](https://github.com/KaiserGrid/DatumLens) | Air-gapped, multi-stage engineering drawing extraction, GD&T relation graph & AS9100D inspection suite with Liquid Glas… | `Python` |
 | [**Still**](https://github.com/KaiserGrid/Still) | A minimalist, distraction-free Android home screen launcher engineered for calm daily use, instant keyboard-first navig… | `Kotlin` |
 | [**Liquid-FIles**](https://github.com/KaiserGrid/Liquid-FIles) | Liquid Files is a fast, modern Android file manager built with Kotlin, Jetpack Compose, and Material Design 3 featuring… | `Kotlin` |
 | [**Outskill_GEN_AI_Workshop**](https://github.com/KaiserGrid/Outskill_GEN_AI_Workshop) | _No description added yet._ | `Source` |
