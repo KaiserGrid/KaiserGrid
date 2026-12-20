@@ -64,11 +64,11 @@ Showing **8** original committed repositories *(sorted by latest push)*.
 
 | Repository | Summary | Stack |
 | :--- | :--- | :--- |
+| [**DataQuery_AI**](https://github.com/KaiserGrid/DataQuery_AI) | Privacy-first Flask + DuckDB local analytics with zero npm and configurable AI providers (Ollama, llama.cpp, vLLM, Open… | `Python` |
 | [**DatumLens**](https://github.com/KaiserGrid/DatumLens) | Air-gapped, multi-stage engineering drawing extraction, GD&T relation graph & AS9100D inspection suite with Liquid Glas… | `Python` |
 | [**Still**](https://github.com/KaiserGrid/Still) | A minimalist, distraction-free Android home screen launcher engineered for calm daily use, instant keyboard-first navig… | `Kotlin` |
 | [**Liquid-FIles**](https://github.com/KaiserGrid/Liquid-FIles) | Liquid Files is a fast, modern Android file manager built with Kotlin, Jetpack Compose, and Material Design 3 featuring… | `Kotlin` |
 | [**Outskill_GEN_AI_Workshop**](https://github.com/KaiserGrid/Outskill_GEN_AI_Workshop) | Companion repository for the Outskill Generative AI Workshop. | `Source` |
-| [**DataQuery_AI**](https://github.com/KaiserGrid/DataQuery_AI) | Cross-platform local spreadsheet-to-DuckDB engine with distilled SLM (DistilBERT/Gemma2) schema inference, relation map… | `Python` |
 | [**MathMusic**](https://github.com/KaiserGrid/MathMusic) | Experimental Python project that synthesizes music using mathematical equations. | `Python` |
 | [**Portable-Python-3.9.13**](https://github.com/KaiserGrid/Portable-Python-3.9.13) | Embedded Windows Python 3.9.13 runtime pre-installed with dlib, CMake, OpenCV, NumPy, FaceNet, face recognition, and Tk… | `Python` |
 | [**HandTrackingSystem**](https://github.com/KaiserGrid/HandTrackingSystem) | Real-time webcam hand-tracking system built with MediaPipe and OpenCV. | `Source` |
