@@ -5,7 +5,7 @@
 **Aerospace Operations × Applied AI & Automation**  
 Senior Executive (Production Planning & Control) at **TATA Boeing Aerospace** · Hyderabad, India
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-KaiserGrid-0A84FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://kaisergrid.github.io/MyWebsite/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-KaiserGrid-0A84FF?style=for-the-badge&logo=githubpages&logoColor=white)]([https://kaisergrid.github.io/KaiserGrid/])
 [![Medium](https://img.shields.io/badge/Medium-Writing-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@krishna.tech.2say)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rokala-krishna-551490129/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--7464--7373-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0004-7464-7373)
