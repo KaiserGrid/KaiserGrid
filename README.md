@@ -60,10 +60,11 @@
 <br/>
 
 <!-- REPOS:START -->
-Showing **8** original committed repositories *(sorted by latest push)*.
+Showing **9** original committed repositories *(sorted by latest push)*.
 
 | Repository | Summary | Stack |
 | :--- | :--- | :--- |
+| [**WorkPulse**](https://github.com/KaiserGrid/WorkPulse) | Modern, local-first Android time-tracking and attendance app built with Kotlin, Jetpack Compose, Room, and optional Fir… | `Kotlin` |
 | [**DataQuery_AI**](https://github.com/KaiserGrid/DataQuery_AI) | Privacy-first Flask + DuckDB local analytics with zero npm and configurable AI providers (Ollama, llama.cpp, vLLM, Open… | `Python` |
 | [**DatumLens**](https://github.com/KaiserGrid/DatumLens) | Air-gapped, multi-stage engineering drawing extraction, GD&T relation graph & AS9100D inspection suite with Liquid Glas… | `Python` |
 | [**Still**](https://github.com/KaiserGrid/Still) | A minimalist, distraction-free Android home screen launcher engineered for calm daily use, instant keyboard-first navig… | `Kotlin` |
