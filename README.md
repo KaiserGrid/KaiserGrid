@@ -60,10 +60,11 @@
 <br/>
 
 <!-- REPOS:START -->
-Showing **9** original committed repositories *(sorted by latest push)*.
+Showing **10** original committed repositories *(sorted by latest push)*.
 
 | Repository | Summary | Stack |
 | :--- | :--- | :--- |
+| [**cad-to-sheet**](https://github.com/KaiserGrid/cad-to-sheet) | Automated multi-sheet ASME Y14.5 / AS9100D manufacturing engineering drawing generator from 3D STEP B-Rep CAD assemblie… | `Python` |
 | [**Aura_launcher**](https://github.com/KaiserGrid/Aura_launcher) | _No description added yet._ | `Kotlin` |
 | [**WorkPulse**](https://github.com/KaiserGrid/WorkPulse) | Modern, local-first Android time-tracking and attendance app built with Kotlin, Jetpack Compose, Room, and optional Fir… | `Kotlin` |
 | [**DataQuery_AI**](https://github.com/KaiserGrid/DataQuery_AI) | Privacy-first Flask + DuckDB local analytics with zero npm and configurable AI providers (Ollama, llama.cpp, vLLM, Open… | `Python` |
