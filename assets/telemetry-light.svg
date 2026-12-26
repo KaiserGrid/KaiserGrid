@@ -17,7 +17,7 @@
     <circle cx="712" cy="34.5" r="3.4" fill="#15803D">
       <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/>
     </circle>
-    <text x="884" y="38" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="9" fill="#64748B" text-anchor="end" letter-spacing="0.9">SYNCED 2026-12-26 05:16 UTC</text>
+    <text x="884" y="38" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="9" fill="#64748B" text-anchor="end" letter-spacing="0.9">SYNCED 2026-12-26 12:41 UTC</text>
     <line x1="36" y1="48" x2="884" y2="48" stroke="#D5DFEC" stroke-width="0.9"/>
     <line x1="452" y1="62" x2="452" y2="214" stroke="#D5DFEC" stroke-width="1"/>
     <g>
